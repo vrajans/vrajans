@@ -1,0 +1,5 @@
+de-youtube-raw-dataset-varath 
+
+
+aws s3 cp . s3://de-youtube-raw-dataset-varath/youtube/raw_statistics_reference_data/ --recursive --exclude "*" --include "*.json"
+
